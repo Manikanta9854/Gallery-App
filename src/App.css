@@ -1,0 +1,74 @@
+
+*{
+  margin:0px;
+  padding:0px;
+  box-sizing: border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+.gal-inp h2{
+  margin-top:15px;
+  margin-bottom:-6px; /* this margin-bottom is used to reduce the space btw the input field and h2 text*/
+  font-size: 35px;
+  color: rgb(255, 122, 6);
+}
+h4{
+  font-size: 30px;
+  font-style:normal;
+  color: red;
+  animation: blink 1s infinite; /* this css used for blinking animation*/
+}
+@keyframes blink {
+  50% { opacity: 0; }  /* this keyframes is used for blinking of h4 tag*/
+}
+.gal-inp{
+  margin:20px 132px;
+  width:1000px;
+  height:1000px;
+  background-color: beige;
+  border:5px solid rgb(245, 141, 5);
+  border-radius: 10px;
+  overflow: hidden;
+}
+input[type="text"]{
+  padding:5px; /* used for giving space inside input field while writing*/
+  width:217px;
+  height:29px;
+  margin-top:0px;
+  background-color: rgba(233, 218, 130, 0.555);
+  font-size:large;
+  font-weight: bold ;
+  border: 3px solid orange;
+  border-radius: 5px;
+  color:brown; /* used for coloring inside the input text*/
+}
+input:focus{
+  outline:none; /*this is for removing outline for input field for both search input and submit input*/ 
+}
+input[type="submit"]{
+  width:100px;
+  height:30px;
+   margin-left:-7px;   /*for adjusting submit buttton to left */
+  border:1.5px solid rgb(249, 185, 67);
+  border-radius: 4px;
+  font-size: large;
+  background-color: rgba(90, 205, 243, 0.274);
+  color:rgb(244, 150, 56);
+  font-weight: 600;
+
+}
+.picshow{
+  display:flex;
+  flex-wrap: wrap;
+  overflow-y: auto; /* here this is used for creating a scroll bar along vertical dir bcz y axis*/
+  gap:7px;
+  padding-top:5px;
+  padding-bottom: 7px;  /* we should not give img width and height here bcz it will create containers but originally images have their same size */
+  height:810px;
+  justify-content: space-around;
+}
+.picshow img {
+      width:200px;
+      height:200px;
+      border-radius: 5px;
+      border:2px solid rgb(244, 143, 54);
+}
